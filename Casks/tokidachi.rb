@@ -1,6 +1,6 @@
 cask "tokidachi" do
-  version "0.7.3"
-  sha256 "b47c1f54642643a6971e82bd8a7fabaeb96cc1aed7a3653044f00eb11eccac39"
+  version "0.8.0"
+  sha256 "6fd4198c3cde541421ee42c2e1aaecf1ed6c97ad7c28be7a8cad1c491020e92d"
 
   url "https://github.com/TokiKorp/tokidashi/releases/download/v#{version}/Tokidachi_0.1.0_universal.dmg"
   name "Tokidachi"
